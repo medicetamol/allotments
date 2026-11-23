@@ -11,6 +11,14 @@
       "file": "2026-r1.json"
     },
     {
+      "id": "2026-r2",
+      "exam": "NEET-PG",
+      "label": "NEET-PG 2026 · Round 2",
+      "year": 2026,
+      "round": 2,
+      "file": "2026-r2.json"
+    },
+    {
       "id": "2025-r2",
       "exam": "NEET-PG",
       "label": "NEET-PG 2025 · Round 2",
