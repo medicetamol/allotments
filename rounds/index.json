@@ -43,6 +43,14 @@
       "file": "2024-r1.json"
     },
     {
+      "id": "2026-wb-r2",
+      "exam": "WB-PG",
+      "label": "WB PG 2026 · Round 2",
+      "year": 2026,
+      "round": 2,
+      "file": "2026-wb-r2.json"
+    },
+    {
       "id": "2025-wb-r1",
       "exam": "WB-PG",
       "label": "WB PG 2025 · Round 1",
